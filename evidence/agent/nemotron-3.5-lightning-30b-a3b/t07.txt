@@ -1,0 +1,38 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:27:46.120Z
+
+QUESTION
+Mailgun charged us $800 for October 2026 on a paid plan. Did they break their SLA? Are we owed a credit?
+
+TOOLS CALLED, IN ORDER
+check_credit, get_rule_card
+
+ANSWER
+**Mailgun - October 2026 (USD 800 bill)**  
+
+| Item | Value (from the tools) |
+|------|------------------------|
+| **SLA check** (`check_credit`) | **Verdict:** `NOT_OWED` |
+| **Uptime on covered services** | **100 %** (API, SMTP & Outbound Delivery) |
+| **SLA threshold** | **99.99 %** (quoted in the rule card) |
+| **Minutes counted** | **0** (no outage was recorded as covered) |
+| **Credit percent** | **0 %** |
+| **Credit amount (USD)** | **$0** |
+| **Last day to claim** | **None - the SLA does not state a claim window; the guidance is "claim as soon as possible."** |
+| **Check ID & page** | `6hkc-fmd` - <https://moneyowed.vercel.app/check/6hkc-fmd> |
+| **Rule-card summary** | Mailgun's SLA (see rule card) requires **≥ 99.99 %** uptime for "API, SMTP and Outbound Delivery".  Credit is **5 % of the monthly fee for each full 30-minute block of unavailability** (after the first 0.01 %).  The cap is **50 % of the fees for that billing period**.  The English SLA text does **not** specify a claim deadline, so Money Owed records "claim as soon as possible." |
+
+### What this means for you
+- **Did Mailgun break their SLA?** No. The recorded uptime for the October 2026 period was **100 %**, well above the **99.99 %** threshold.
+- **Are you owed a credit?** No. Because there were no covered outages, the credit calculation yields **$0**. The system also notes that there is no formal claim window, so you would only be able to request a credit if an outage had actually occurred.
+
+### Next steps you can take
+1. **No action is required** for a credit because the SLA was not breached.  
+2. If you believe an outage occurred that wasn't captured, you can open a support ticket in the Mailgun control panel and reference the SLA clause (they ask customers to "show its use was adversely affected").  
+3. For future billing periods, you can re-run the `check_credit` tool (or ask Money Owed to do it) as soon as the period ends to see whether any credit becomes owed.
+
+**Bottom line:** Mailgun met its SLA for October 2026, so no service credit is owed. If you have any other questions about the SLA terms or want to monitor a later period, just let me know!
+
+MARKED: completed
+Right answer, written before the run: {"owed":false}
+Model calls 3, tokens 9768 in / 1143 out, cost $0.00091, 25.3 s

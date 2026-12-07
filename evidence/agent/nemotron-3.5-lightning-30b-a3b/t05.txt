@@ -1,0 +1,37 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:26:55.963Z
+
+QUESTION
+We are on Prisma's Business plan and paid $500 for July 2026. Is Prisma's SLA credit owed to us? Give the amount and last day to claim.
+
+TOOLS CALLED, IN ORDER
+list_vendors, check_credit
+
+ANSWER
+**Prisma Business (Pro / Business / Enterprise) - July 2026 billing period**
+
+| Item | Value |
+|------|-------|
+| **Check ID** | `oceqahIK` |
+| **Verdict** | **WINDOW_CLOSED** - the SLA credit window has already ended |
+| **Uptime on covered services** | 99.5671 % (threshold = 99.95 %) |
+| **Covered minutes** | 193.2 min |
+| **Credit percent** | 10 % (but not applied) |
+| **Credit amount (USD)** | *null* - no credit is owed |
+| **Last day to claim** | **2026-09-30** (inclusive) |
+| **Days past the deadline** | -67 days (the window closed 67 days ago) |
+| **Page / proof** | <https://moneyowed.vercel.app/check/oceqahIK> / <https://moneyowed.vercel.app/check/oceqahIK/proof.json> |
+
+**What this means**
+
+- Prisma's SLA for the July 2026 period **does not generate a credit** because the claim window ended on 2026-09-30, which has already passed.
+- No amount is owed, and there is no remaining day to submit a claim for that period.
+
+**Next step for you**
+
+- If you believe there is a different issue (e.g., a more recent billing period or a different service), you can run a new `check_credit` call for that period.
+- Otherwise, no further action is required for the July 2026 SLA credit.
+
+MARKED: not completed, missing amount $50
+Right answer, written before the run: {"owed":true,"amount":50,"last_day":"2026-09-30"}
+Model calls 3, tokens 13176 in / 907 out, cost $0.00110, 22.0 s

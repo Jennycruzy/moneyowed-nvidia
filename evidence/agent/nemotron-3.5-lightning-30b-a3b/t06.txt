@@ -1,0 +1,39 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:27:17.917Z
+
+QUESTION
+Vercel Enterprise, October 2026, we paid $2,000. Are we owed anything under Vercel's SLA, how much, and until when could we claim?
+
+TOOLS CALLED, IN ORDER
+check_credit, check_credit
+
+ANSWER
+**Vercel Enterprise - October 2026 (USD $2,000 bill)**  
+
+| Item | Value (from **check_credit**) |
+|------|------------------------------|
+| **Verdict** | `WINDOW_CLOSED` - the claim window has already passed |
+| **Credit that is owed** | **$200 USD** (10 % of the bill) |
+| **Uptime on covered service** | 99.9645 % (threshold = 99.99 %) |
+| **Minutes counted** | 15.8 min of covered time |
+| **Last day to claim** | **2026-11-05** (inclusive) |
+| **Extended/alternative deadline** | 2026-11-30 (shown as *last_day_to_claim_later_reading*) |
+| **Days left (as of the system reading)** | **-6** (the deadline is already past) |
+| **Rule reference** | "30 days from the moment the credit became owed" |
+| **Check-ID / page** | <https://moneyowed.vercel.app/check/0NIDQ07P> (proof JSON linked from the page) |
+
+### What this means
+- **You are technically entitled to a $200 credit** because Vercel's SLA uptime fell short of the 99.99 % target for the October 2026 period.  
+- **However, the claim window closed on 2026-11-05** (the system shows the window ended -6 days ago from the current reading).  
+- The tool also lists a later date of **2026-11-30**, but the primary deadline that governs the credit is 2026-11-05.
+
+### Next steps for you
+1. **Submit the claim before the primary deadline (2026-11-05)** if you still have time according to your own calendar. Use the check-ID `0NIDQ07P` and the page link above to draft and send the claim to Vercel.  
+2. **If the deadline has already passed**, you can still try to contact Vercel's support to ask whether they will honor the credit as a goodwill gesture, but the automated SLA check marks the window as closed.  
+3. **Keep the proof link** (`https://moneyowed.vercel.app/check/0NIDQ07P/proof.json`) handy in case you need to reference the uptime data or the credit calculation.
+
+> **Bottom line:** A $200 credit is owed under Vercel's SLA for October 2026, but the official claim window closed on 2026-11-05. Act quickly if you still have time, or reach out to Vercel support for any possible exception.
+
+MARKED: completed
+Right answer, written before the run: {"owed":true,"amount":200,"last_day":"2026-11-05"}
+Model calls 3, tokens 9117 in / 1653 out, cost $0.00097, 28.2 s

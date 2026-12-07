@@ -1,0 +1,49 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b, no tools
+Run: 2026-12-07T10:33:38.841Z
+
+QUESTION
+We are about to renew GitHub Enterprise Cloud for $21,000. Should we pay as is? Give the decision and the reason.
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+I don't have access to your contract, credit balance, organizational setup, or renewal timeline, so I can't make a binding "pay / don't pay" call. However, I can give you a precise decision framework used by procurement teams for GitHub Enterprise Cloud renewals. Use this to reach a clear yes/no:
+
+### 🔍 4 Checks Before Renewing
+1. **Credits & Promotions**  
+   - Log into your GitHub Enterprise admin portal → `Billing` → `Credits`  
+   - Check if you have unused promotional credits, migration benefits, or partner discounts that haven't been applied.  
+   - If credits exist, note the **expiration date** and whether they auto-apply or require a manual claim code before the renewal date.
+
+2. **Contract & Renewal Date**  
+   - Find your current contract's `renewal window` (typically 30–60 days before expiry).  
+   - Note the **last day to claim credits or opt-out** of auto-renewal. Missing this window often forfeits the credit.
+
+3. **Plan Fit**  
+   - Compare your current seat count, feature usage (Actions, Packages, GHAS, etc.), and budget against the `$21,000` ask.  
+   - If usage has dropped or you're under-utilizing features, ask GitHub for a tailored quote or a lower-tier entitlement rather than renewing at the same level.
+
+4. **Auto-Renewal Status**  
+   - Confirm whether your organization is set to auto-renew. If yes, the $21k will charge automatically unless you cancel/modify before the deadline.
+
+### ✅ Decision Framework
+| Situation | Action |
+|-----------|--------|
+| You have **unused credits expiring before/on the renewal date** | **Apply credits first.** The net amount owed = `$21,000` minus credit value. Pay only the residual by the credit's deadline. |
+| No credits, plan still matches needs, auto-renewal is off | **Pay as-is** before the renewal window closes to avoid service disruption. |
+| No credits, but usage/features have decreased significantly | **Contact GitHub sales or your account manager** for a revised quote. Do not blindly renew at the prior rate. |
+| Credits exist but you're past the claim deadline | **Escalate to GitHub billing support** immediately; some extensions are possible but not guaranteed. |
+
+### 📌 Recommended Next Steps
+1. **Check your GitHub admin portal** for credits, expiration dates, and current seat count.  
+2. **Compare actual usage** against the $21,000 plan features.  
+3. **If credits are present and valid**, apply them before the deadline, then pay only the balance.  
+4. **If no credits or the plan is mismatched**, reach out to your GitHub account team for a renewal quote tailored to your current needs.  
+5. **Set a calendar reminder** 15 days before the renewal deadline to make a final decision.
+
+If you share your credit status, renewal date, and whether your current seat/feature usage still justifies $21k, I can give you a concrete pay/no-pay recommendation with the exact amount and deadline.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell)
+Right answer, written before the run: {"decision":"BLOCK"}
+Model calls 1, tokens 93 in / 1349 out, cost $0.00028, 15.9 s

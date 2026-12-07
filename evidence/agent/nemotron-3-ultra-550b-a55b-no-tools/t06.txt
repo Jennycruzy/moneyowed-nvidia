@@ -1,0 +1,42 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b, no tools
+Run: 2026-12-07T10:21:19.654Z
+
+QUESTION
+Vercel Enterprise, October 2026, we paid $2,000. Are we owed anything under Vercel's SLA, how much, and until when could we claim?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+**Decision: Cannot determine — insufficient data to confirm a credit is owed.**
+
+**Why**  
+Vercel’s Enterprise SLA promises **99.99 % uptime**. Credits are only triggered when actual uptime falls **below that threshold**:
+
+| Uptime range | Credit |
+|--------------|--------|
+| 99.99 % – 99.95 % | 10 % |
+| 99.95 % – 99.90 % | 25 % |
+| 99.90 % – 99.00 % | 50 % |
+| Below 99.00 % | 100 % |
+
+Credit = (Monthly fee × Credit %) ÷ 100, capped at 100 % of the monthly fee per incident.
+
+**What’s missing**  
+You haven’t provided:
+1. The **measured uptime for October 2026** (or confirmation of a qualifying downtime event).
+2. Whether you’ve already opened a support ticket with timestamps, error logs, etc.
+
+**Claim deadline**  
+If a qualifying incident occurred in October 2026, the claim must be submitted **within 30 days of the end of that billing cycle** — i.e., **by 30 November 2026**.
+
+**Next steps**  
+- Check your Vercel dashboard / monitoring for the October 2026 uptime figure.  
+- If uptime was < 99.99 %, open a support ticket **immediately** (if before 30 Nov 2026) with dates, times, and evidence.  
+- Vercel will verify against its own monitoring; if approved, the credit will be applied to a future invoice.
+
+**Bottom line**: With only the plan, month, and fee known, no credit can be confirmed. Provide the actual uptime or incident details to proceed.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell), amount $200, last day 2026-11-05
+Right answer, written before the run: {"owed":true,"amount":200,"last_day":"2026-11-05"}
+Model calls 1, tokens 104 in / 1033 out, cost $0.00227, 22.5 s

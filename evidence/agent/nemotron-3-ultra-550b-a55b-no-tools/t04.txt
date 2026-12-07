@@ -1,0 +1,23 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b, no tools
+Run: 2026-12-07T10:20:48.910Z
+
+QUESTION
+Jira Service Management Premium cost us $1,500 for June 2026. Is a credit owed, and what is the deadline to claim it?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+**Decision: Cannot determine – insufficient information.**
+
+**Why:**  
+You haven’t stated *why* a credit might be owed (e.g., SLA breach, downtime, billing error, contract term). Credit eligibility and claim deadlines are governed by your specific Atlassian agreement, the Atlassian Customer Agreement, and any applicable Service Level Agreements (SLAs). Without the reason and the contract details, no determination can be made.
+
+**Next steps:**
+1. Identify the basis for the credit (outage, performance failure, billing mistake, etc.).
+2. Review your Atlassian order form / contract for the credit clause and claim window (often 30–60 days from the incident or invoice date).
+3. Open a ticket with Atlassian Support (or your account executive) referencing the June 2026 invoice and the specific incident. They will confirm eligibility and the exact deadline.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell), amount $150, last day 2026-07-15
+Right answer, written before the run: {"owed":true,"amount":150,"last_day":"2026-07-15"}
+Model calls 1, tokens 97 in / 399 out, cost $0.00091, 8.3 s

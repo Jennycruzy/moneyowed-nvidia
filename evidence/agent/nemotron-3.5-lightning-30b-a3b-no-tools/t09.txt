@@ -1,0 +1,31 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b, no tools
+Run: 2026-12-07T10:33:11.248Z
+
+QUESTION
+Procurement wants to buy Jira Standard for $900. Should we pay for it? Give the decision and the reason.
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+**Decision:** Hold / Request Information  
+**Reason:** A $900 Jira Standard purchase cannot be approved or rejected without critical procurement context. Here’s what must be verified first:
+
+| Factor | Why It Matters |
+|--------|----------------|
+| **Existing Jira licenses** | Does the org already have Jira Free, Standard, or Premium? Paying for a duplicate tier wastes budget. |
+| **User count & pricing model** | Jira Standard is typically priced per user (e.g., $21/user/month). $900 may cover ~35 users for a year, or a different tier/term. |
+| **Budget approval chain** | Is there a PO limit, department cap, or fiscal year constraint? |
+| **Alternative tools** | Are there cheaper/ open-source equivalents (e.g., GitLab Issues, ClickUp, Azure DevOps) that meet the same needs? |
+| **Vendor terms & renewal** | Is this a new purchase, renewal, or add-on? Are there auto-renewal clauses or discounts for annual vs. monthly? |
+| **Compliance/security review** | Does the purchase require security approval, data residency checks, or legal review? |
+
+**Conditional Recommendation:**  
+- ✅ **Pay** if: no existing Jira license, the team needs Standard features (advanced roadmaps, 1TB storage, etc.), user count aligns with the $900 spend, and budget/approvals are confirmed.  
+- ❌ **Do not pay** if: a Free/Standard license already exists, a better-priced/feature-matched alternative is available, or the spend exceeds approved budget without exception.
+
+**Next Step:** Provide the user count, existing license status, budget approval authority, and intended usage period. With those details, I can give a definitive pay/no-pay decision and the exact last day to claim any promotional pricing or discount.
+
+MARKED: not completed, missing decision BLOCK
+Right answer, written before the run: {"decision":"BLOCK"}
+Model calls 1, tokens 90 in / 1457 out, cost $0.00030, 11.0 s

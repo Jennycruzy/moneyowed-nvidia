@@ -1,0 +1,43 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b, no tools
+Run: 2026-12-07T10:32:22.325Z
+
+QUESTION
+Vercel Enterprise, October 2026, we paid $2,000. Are we owed anything under Vercel's SLA, how much, and until when could we claim?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+Based on the information provided and standard Vercel Enterprise SLA policy, here is a clear, accurate breakdown:
+
+### 🔍 Whether a Credit Is Owed
+Vercel's Enterprise SLA typically provides service credits **only if monthly uptime falls below the contracted threshold** (commonly 99.9% or 99.95% depending on the exact plan version and contract). Credits are **not** automatically issued for general performance, feature availability, or billing timing—they are specifically tied to verified SLA breaches.
+
+To determine if you're owed a credit, you would need to:
+- Review the uptime monitoring data for the relevant billing month
+- Compare it to the SLA threshold in your signed Enterprise agreement
+- Check whether any exclusions or force-majeure events apply
+
+⚠️ I don't have real-time access to your specific contract, current SLA version, or uptime logs, so I cannot calculate or confirm whether a credit is actually owed.
+
+### 💰 How Much (If Any)
+If an SLA breach is verified, credits are typically calculated as a **percentage of the monthly fee** for each percentage point the uptime falls below the threshold. For example:
+- Common structure: 10% credit for each 0.1% below 99.9%, up to a maximum of 100% of the monthly fee
+- Exact percentages, caps, and calculation methods are defined in your Vercel contract
+
+Without your uptime data and contract terms, I cannot state a dollar amount.
+
+### 📅 Last Day to Claim
+SLA credits must usually be **requested within 30 to 60 days after the end of the billing month** in which the breach occurred. Vercel's current policy typically requires written notice via their support or billing portal within this window. If the October 2026 reference is actually a past or current billing month, the claiming deadline would be ~30–60 days after that month's end. If "October 2026" is future-dated, the SLA and claiming window won't open until that period occurs.
+
+### ✅ Clear Decision & Next Steps
+1. **Check your uptime** for the month in question (via Vercel's dashboard or monitoring tools).
+2. **Compare it to your Enterprise SLA threshold** (found in your contract or Vercel's current SLA page).
+3. **If uptime was below threshold**, open a billing/SLA support ticket within 30 days of the month's end, referencing the specific downtime data.
+4. **If uptime met the threshold**, no credit is owed, and your $2,000 Enterprise plan remains active per its terms.
+
+**Bottom line:** Without verified SLA breach data for the relevant billing period, I cannot confirm a credit is owed, specify an amount, or give a valid claiming deadline. Review your uptime logs and contract, then contact Vercel Billing/Support with the data to initiate a formal SLA credit request if applicable.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell), amount $200, last day 2026-11-05
+Right answer, written before the run: {"owed":true,"amount":200,"last_day":"2026-11-05"}
+Model calls 1, tokens 104 in / 1720 out, cost $0.00035, 25.7 s

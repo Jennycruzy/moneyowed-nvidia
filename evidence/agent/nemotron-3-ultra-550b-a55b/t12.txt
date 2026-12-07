@@ -1,0 +1,25 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:19:11.790Z
+
+QUESTION
+Is it safe to pay $2,400 for Bitbucket Premium? Give the decision and the reason.
+
+TOOLS CALLED, IN ORDER
+prepay_check
+
+ANSWER
+**Decision: ALLOW**
+
+**Reason:**  
+Bitbucket Premium carries a written SLA of **99.9 % uptime** (quoted from Atlassian's SLA: "Cloud Plan Service Level Commitment Premium 99.9%").  
+
+In the last six billing months, the SLA was **missed in 2 months** (2026-11 and 2026-10), and a 10 % service credit was owed each time. The other four months (2026-06 through 2026-09) met the 99.9 % target.  
+
+Because the vendor missed its promise in **fewer than 3 of the last 6 months**, the prepay check returns **ALLOW**-the plan has an SLA and the vendor's recent record does not trigger a BLOCK.
+
+**What to do next:**  
+You can proceed with the $2,400 payment for Bitbucket Premium. If you later experience an outage that breaches the 99.9 % SLA, you can run a `check_credit` for that billing period to claim the owed credit (10 % of the period's spend).
+
+MARKED: completed
+Right answer, written before the run: {"decision":"ALLOW"}
+Model calls 2, tokens 6152 in / 621 out, cost $0.00441, 38.1 s

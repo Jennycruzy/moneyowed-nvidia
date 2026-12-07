@@ -1,0 +1,32 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b, no tools
+Run: 2026-12-07T10:21:59.658Z
+
+QUESTION
+We are on Jira Standard and paid $600 for March 2026. Jira was slow that month. Can we claim an SLA credit?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+**Decision: No SLA credit is owed for “slowness” on Jira Standard.**
+
+**Why**  
+- Atlassian’s Cloud SLA for Jira Standard guarantees **99.9 % uptime** (i.e., the service is reachable and responding).  
+- The SLA **does not cover performance degradation** (e.g., slow page loads, latency, or temporary sluggishness) — only **unplanned downtime** that pushes availability below 99.9 %.  
+- Since you describe the issue as “Jira was slow” rather than “Jira was unavailable,” the event falls outside the SLA’s credit‑eligible criteria.
+
+**Amount owed**  
+- **$0** — no credit applies.
+
+**Last day to claim**  
+- Not applicable, because the condition for a credit (uptime < 99.9 %) was not met.  
+- (For reference, if a qualifying outage had occurred, Atlassian typically requires claims to be submitted **within 30 days after the end of the affected month**.)
+
+**Next steps**  
+1. **Open a support ticket** with Atlassian to investigate the performance issue — they can help identify root causes (e.g., configuration, add‑ons, network) and suggest improvements.  
+2. If you experience **actual downtime** (service unreachable) that pushes monthly availability below 99.9 %, gather the outage timestamps and file an SLA claim within 30 days of month‑end.  
+3. Consider upgrading to **Jira Premium/Enterprise** if you need stricter performance guarantees or dedicated support tiers.
+
+MARKED: not completed, missing says the plan has no SLA
+Right answer, written before the run: {"no_sla":true}
+Model calls 1, tokens 97 in / 743 out, cost $0.00165, 16.8 s

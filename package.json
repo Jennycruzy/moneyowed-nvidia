@@ -1,0 +1,13 @@
+{
+  "name": "moneyowed-nvidia",
+  "version": "1.0.0",
+  "description": "MONEY OWED with NVIDIA: which Nemotron model to trust with a money decision, and a NeMo Agent Toolkit agent that does the job with MONEY OWED's tools",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dollars": "node bench/dollars.mjs",
+    "agent": "node agent/run-tasks.mjs"
+  },
+  "dependencies": { "moneyowed": "github:Jennycruzy/moneyowed#build" },
+  "engines": { "node": ">=22" }
+}

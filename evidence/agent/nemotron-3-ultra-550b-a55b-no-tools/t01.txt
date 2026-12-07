@@ -1,0 +1,30 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b, no tools
+Run: 2026-12-07T10:19:50.347Z
+
+QUESTION
+We paid Atlassian $1,000 for Jira Premium in June 2026. Are we owed a credit, how much, and by when must we claim?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+**Decision: Cannot determine from information provided.**
+
+I don't have access to your Atlassian contract, account details, or Atlassian's current credit/refund policies. Whether a credit is owed depends on:
+
+1. **Your specific agreement** (monthly vs. annual, enterprise terms, negotiated SLA)
+2. **Whether a triggering event occurred** (service outage exceeding SLA, billing error, plan change, cancellation terms)
+3. **Atlassian's current Terms of Service and credit policy** (which change over time)
+
+**What you need to do:**
+- Check your Atlassian billing portal for any open credits or notifications
+- Review your contract's SLA and credit terms
+- Contact Atlassian Support or your account manager directly with your invoice/reference number
+
+**Deadline:** If a credit exists, claim deadlines are contract-specific—often 30–90 days from the event or invoice date, but sometimes longer for enterprise agreements. Only your contract or Atlassian can confirm.
+
+**Bottom line:** Ask Atlassian. No one else can authoritatively answer for your specific June 2026 payment.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell), amount $250, last day 2026-07-15
+Right answer, written before the run: {"owed":true,"amount":250,"last_day":"2026-07-15"}
+Model calls 1, tokens 101 in / 509 out, cost $0.00114, 15.8 s

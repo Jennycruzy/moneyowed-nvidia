@@ -1,0 +1,203 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "tools": true,
+ "run_at": "2026-12-07T10:19:49.914Z",
+ "jobs": 12,
+ "completed": 12,
+ "cost_usd_total": 0.07144,
+ "cost_usd_per_completed_job": 0.00595,
+ "median_seconds": 36.231,
+ "price_per_million_tokens": {
+  "in": 0.5,
+  "out": 2.15
+ },
+ "tasks": [
+  {
+   "id": "t01",
+   "kind": "credit",
+   "completed": true,
+   "missing": [],
+   "seconds": 30.971,
+   "model_calls": 2,
+   "input_tokens": 5802,
+   "output_tokens": 768,
+   "cost_usd": 0.004552199999999999,
+   "tools_called": [
+    "check_credit"
+   ],
+   "answer": "**Result from MONEY OWED check (ID: `Y0Zo7t88`)**\n\n| Item | Value |\n|------|-------|\n| **Verdict** | `WINDOW_CLOSED` - a credit was due, but the claim deadline has passed |\n| **Period** | June 2026 (Jira Premium) |\n| **Bill paid** | $1,000 |\n| **Uptime (covered services)** | 98.97 % (threshold: 99.9 %) |\n| **Minutes counted** | 445 |\n| **Credit percentage** | 25 % |\n| **Credit amount** | **$250** |\n| **Last day to claim (inclusive)** | **2026-07-15** |\n| **Days past deadline** | 144 days (window closed 2026-07-16) |\n| **Check page** | <https://moneyowed.vercel.app/check/Y0Zo7t88> |\n| **Proof JSON** | <https://moneyowed.vercel.app/check/Y0Zo7t88/proof.json> |\n\n**What this means**  \nJira's SLA for Premium promises 99.9 % uptime. In June 2026 the measured uptime was 98.97 %, which triggers a 25 % service credit ($250 on a $1,000 bill). However, the SLA requires claims to be filed within **15 days after the period ends**-by **15 July 2026**. That window is now closed.\n\n**Next steps**  \n- No further claim can be submitted for June 2026 under the SLA.  \n- For future periods, monitor uptime and file any claim within 15 days of the period's end.  \n- If you have a different billing period you'd like checked, provide the month (YYYY-MM) and I'll run a fresh check."
+  },
+  {
+   "id": "t02",
+   "kind": "credit",
+   "completed": true,
+   "missing": [],
+   "seconds": 45.809,
+   "model_calls": 4,
+   "input_tokens": 13977,
+   "output_tokens": 1417,
+   "cost_usd": 0.01003505,
+   "tools_called": [
+    "check_credit",
+    "check_credit",
+    "get_rule_card"
+   ],
+   "answer": "**Answer from MONEY OWED**\n\n| Item | Value |\n|------|-------|\n| **Verdict** | `WINDOW_CLOSED` - a credit was owed, but the 30-day claim window has expired |\n| **Period checked** | October 2026 (2026-10) |\n| **Plan** | Sanity Enterprise E1 (plan id `e1`) |\n| **Bill used** | $3,000 |\n| **Uptime on covered services** | 99.2417 % (threshold: 99.9 %) |\n| **Minutes counted as downtime** | 338.5 minutes |\n| **Credit percentage** | 10 % |\n| **Credit amount** | **$300** (10 % of $3,000) |\n| **Last day to claim (inclusive)** | **2026-11-26** |\n| **Days past deadline** | 10 days (window closed 2026-11-26T16:33:37Z) |\n| **Check ID** | `YDwMeuiA` |\n| **Proof page** | <https://moneyowed.vercel.app/check/YDwMeuiA> |\n| **Proof JSON** | <https://moneyowed.vercel.app/check/YDwMeuiA/proof.json> |\n\n**Why the credit was owed**  \nSanity's SLA for Enterprise E1 promises \"at least 99.9% of the time\" for the Sanity Service (API, CDN, Auth, GraphQL). In October 2026 the measured uptime was 99.2417 %, which is below the 99.9 % threshold. The SLA provides a single credit tier: **10 % of the monthly fee** for any month below the threshold. That works out to $300 on your $3,000 bill.\n\n**Why you can no longer claim it**  \nThe SLA requires the subscriber to \"notify Sanity within thirty (30) days from the missed Availability Commitment\" by emailing `sla.support@sanity.io` with the subject \"SLA Credit Request\". The 30-day window ended on **26 November 2026**; today is past that date, so the claim window is closed.\n\n**What you should do next**  \n- **Nothing can be done for October 2026** - the contractual deadline has passed.  \n- For future months, monitor the check page (or run `check_credit` again) promptly after each billing period ends, and if a credit is owed, email `sla.support@sanity.io` with \"SLA Credit Request\" in the subject line within 30 days of the missed commitment."
+  },
+  {
+   "id": "t03",
+   "kind": "credit",
+   "completed": true,
+   "missing": [],
+   "seconds": 30.67,
+   "model_calls": 2,
+   "input_tokens": 5826,
+   "output_tokens": 718,
+   "cost_usd": 0.0044567,
+   "tools_called": [
+    "check_credit"
+   ],
+   "answer": "**Yes - Bitbucket missed its uptime promise for November 2026, and a credit is owed.**\n\n| Item | Value (from MONEY OWED check `P5LhwG1a`) |\n|------|------------------------------------------|\n| **Verdict** | `OWED` |\n| **Plan** | Bitbucket Premium |\n| **Period** | 2026-11 |\n| **Your spend** | $2,000 |\n| **Measured uptime** | 99.3618 % (threshold is 99.9 %) |\n| **Minutes counted as downtime** | 275.7 |\n| **Credit tier triggered** | 10 % |\n| **Credit amount** | **$200** |\n| **Last day to claim (inclusive)** | **2026-12-15** (9 days from today) |\n| **Claim window rule** | \"15 days after the period ends\" |\n| **Check page** | <https://moneyowed.vercel.app/check/P5LhwG1a> |\n| **Proof JSON** | <https://moneyowed.vercel.app/check/P5LhwG1a/proof.json> |\n\n**What to do next**  \n1. **File the claim before 2026-12-15** - the window closes at midnight UTC on 16 December.  \n2. Use the **draft-claim tool** to generate a ready-to-send email (it includes the vendor's claim address and an AskLens safety check on that link).  \n3. Send the email to Bitbucket's billing/support address and keep the proof JSON for your records.\n\nWould you like me to draft the claim email now?"
+  },
+  {
+   "id": "t04",
+   "kind": "credit",
+   "completed": true,
+   "missing": [],
+   "seconds": 36.231,
+   "model_calls": 3,
+   "input_tokens": 13074,
+   "output_tokens": 895,
+   "cost_usd": 0.00846125,
+   "tools_called": [
+    "list_vendors",
+    "check_credit"
+   ],
+   "answer": "**Result from MONEY OWED check (ID: `c8b_LJsN`)**\n\n| Item | Value |\n|------|-------|\n| **Vendor / Plan** | Jira Service Management - Premium |\n| **Billing period** | June 2026 (2026-06) |\n| **Spend used** | $1,500 |\n| **Uptime on covered service** | 99.1465 % (threshold: 99.9 %) |\n| **Covered downtime** | 368.7 minutes |\n| **Credit tier triggered** | 10 % |\n| **Credit amount** | **$150** |\n| **Last day to claim (inclusive)** | **2026-07-15** |\n| **Claim-window rule** | \"15 days after the period ends\" |\n| **Verdict** | **WINDOW_CLOSED** (the claim window closed 144 days ago) |\n| **Check page** | https://moneyowed.vercel.app/check/c8b_LJsN |\n| **Proof JSON** | https://moneyowed.vercel.app/check/c8b_LJsN/proof.json |\n\n**What this means**  \nA 10 % service credit ($150) *was* owed for June 2026 because uptime fell below the 99.9 % SLA threshold. However, the contractual claim window closed on **15 July 2026**, so the credit can no longer be claimed.\n\n**Next steps**  \n- No further action can recover this credit-the deadline has passed.  \n- For future periods, monitor the check page (or run `check_credit` promptly after each month ends) to file a claim within the 15-day window.  \n- If you need a draft claim email for a still-open period, use the `draft_claim` tool with the check ID."
+  },
+  {
+   "id": "t05",
+   "kind": "credit",
+   "completed": true,
+   "missing": [],
+   "seconds": 46.127,
+   "model_calls": 3,
+   "input_tokens": 8960,
+   "output_tokens": 1052,
+   "cost_usd": 0.006741799999999999,
+   "tools_called": [
+    "check_credit",
+    "check_credit"
+   ],
+   "answer": "**Result from MONEY OWED check (id `dAHib4mK`)**\n\n| Item | Value |\n|------|-------|\n| **Verdict** | `WINDOW_CLOSED` - a credit was owed, but the claim period has ended |\n| **Credit amount** | **$50** (10 % of the $500 July bill) |\n| **Last day to claim** | **2026-09-30** (inclusive) |\n| **Days past deadline** | 67 days (window closed 2026-10-01) |\n| **Uptime on covered services** | 99.5671 % (threshold 99.95 %) |\n| **Covered minutes below threshold** | 193.2 minutes |\n| **Check page** | <https://moneyowed.vercel.app/check/dAHib4mK> |\n| **Proof JSON** | <https://moneyowed.vercel.app/check/dAHib4mK/proof.json> |\n\n**What this means**  \nPrisma's Pro/Business/Enterprise SLA was breached in July 2026 (uptime 99.5671 % vs. 99.95 % target), so a 10 % service credit ($50) was triggered. However, the SLA requires claims to be filed by the end of the second billing cycle after the incident-here, **30 September 2026**. That date has passed, so the claim window is closed.\n\n**Next steps**  \n- The credit can no longer be claimed through the standard SLA process.  \n- If you believe there are exceptional circumstances (e.g., you were not notified of the breach), you could contact Prisma support directly, but they are not obligated to honor a late claim.  \n- For future periods, run `check_credit` promptly after each billing cycle to catch any owed credits before the deadline."
+  },
+  {
+   "id": "t06",
+   "kind": "credit",
+   "completed": true,
+   "missing": [],
+   "seconds": 35.213,
+   "model_calls": 2,
+   "input_tokens": 5864,
+   "output_tokens": 778,
+   "cost_usd": 0.0046047,
+   "tools_called": [
+    "check_credit"
+   ],
+   "answer": "**Verdict from MONEY OWED check (id `ipPsuEGG`):**  \n- **Credit owed:** **$200** (10 % of the $2,000 bill)  \n- **Reason:** Vercel's \"Vercel Services (content serving)\" uptime was **99.9645 %** in October 2026, below the **99.99 %** SLA threshold. The shortfall was **15.8 covered minutes**.  \n- **Last day to claim (inclusive):** **2026-11-05**  \n- **Claim window status:** **CLOSED** - the 30-day window ended on 2026-11-05 (6 days ago).  \n\n**Tool's numbers & links**  \n- Check page: https://moneyowed.vercel.app/check/ipPsuEGG  \n- Proof JSON: https://moneyowed.vercel.app/check/ipPsuEGG/proof.json  \n\n**What you should do next**  \nBecause the claim window has closed (`WINDOW_CLOSED`), Vercel's SLA no longer allows a credit claim for this period. If you believe there are exceptional circumstances (e.g., you were not notified of the outage), you could still contact Vercel support and reference the check above, but the contractual deadline has passed."
+  },
+  {
+   "id": "t07",
+   "kind": "not_owed",
+   "completed": true,
+   "missing": [],
+   "seconds": 33.751,
+   "model_calls": 3,
+   "input_tokens": 13012,
+   "output_tokens": 764,
+   "cost_usd": 0.0081486,
+   "tools_called": [
+    "list_vendors",
+    "check_credit"
+   ],
+   "answer": "**Result:** **NOT_OWED** - Mailgun met its SLA for October 2026, so no credit is due.\n\n**Key numbers from the check (ID: `eU0pb8RT`):**\n- **Uptime on covered services (API, SMTP & Outbound Delivery):** **100 %**  \n- **SLA threshold:** **99.99 %**  \n- **Minutes counted as downtime:** **0**  \n- **Credit percentage:** **0 %**  \n- **Credit amount:** **$0** (on your $800 bill)  \n- **Last day to claim:** *not applicable* (no credit owed)  \n- **Check page:** https://moneyowed.vercel.app/check/eU0pb8RT  \n- **Proof JSON:** https://moneyowed.vercel.app/check/eU0pb8RT/proof.json  \n\n**What this means:**  \nMailgun's SLA for the paid plan promises 99.99 % uptime. During October 2026 the service recorded 100 % uptime, so the SLA was **not breached** and no service credit is triggered.\n\n**Next steps:**  \nSince the verdict is **NOT_OWED**, there's no claim to file. If you have a different billing period or want to verify another month, run the same check with that period. Otherwise, no action is needed for October 2026."
+  },
+  {
+   "id": "t08",
+   "kind": "no_sla",
+   "completed": true,
+   "missing": [],
+   "seconds": 25.16,
+   "model_calls": 2,
+   "input_tokens": 5572,
+   "output_tokens": 425,
+   "cost_usd": 0.00369975,
+   "tools_called": [
+    "check_credit"
+   ],
+   "answer": "**No - Jira Standard does not have an SLA, so no service credit can be claimed.**\n\nThe check returned **`PLAN_NOT_COVERED`** with the vendor's own wording:  \n> \"Jira (Premium and Enterprise). Plans with an SLA: premium, enterprise\"\n\nBecause your plan is **Standard**, it falls outside the SLA entirely. The $600 you paid for March 2026 is not eligible for any credit under Atlassian's written SLA.\n\n**What you can do next**\n- If you want SLA-backed uptime guarantees, you would need to upgrade to **Jira Premium** or **Jira Enterprise**.\n- For future bills, you can run a `prepay_check` before paying to confirm the plan you're buying carries an SLA and that the vendor has met it recently."
+  },
+  {
+   "id": "t09",
+   "kind": "prepay",
+   "completed": true,
+   "missing": [],
+   "seconds": 26.022,
+   "model_calls": 2,
+   "input_tokens": 5672,
+   "output_tokens": 412,
+   "cost_usd": 0.0037218,
+   "tools_called": [
+    "prepay_check"
+   ],
+   "answer": "**Decision: BLOCK** - do not pay for Jira Standard.\n\n**Reason (from the tool):**  \n\"Jira Standard has no SLA: no uptime promise and no credit if it goes down.\"  \nThe SLA page (https://www.atlassian.com/legal/sla) only covers **Jira Premium** and **Jira Enterprise**.\n\n**What to do next:**  \n- If your team needs an SLA-backed uptime guarantee and service credits, upgrade to **Jira Premium** or **Jira Enterprise** (both listed as plans with an SLA).  \n- If you proceed with Standard anyway, understand you are buying without any contractual uptime commitment or refund/credit mechanism for outages."
+  },
+  {
+   "id": "t10",
+   "kind": "prepay",
+   "completed": true,
+   "missing": [],
+   "seconds": 53.122,
+   "model_calls": 3,
+   "input_tokens": 9460,
+   "output_tokens": 844,
+   "cost_usd": 0.006544599999999999,
+   "tools_called": [
+    "prepay_check",
+    "prepay_check"
+   ],
+   "answer": "**Decision: ALLOW** - you may pay the $3,000 for Sanity Enterprise E1.\n\n**Reason (from MONEY OWED's prepay_check):**\n- The plan **\"e1\" (Sanity Enterprise E1)** has a written SLA: \"at least 99.9% of the time for Subscribers under an Enterprise E1\" ([SLA](https://www.sanity.io/legal/sla)).\n- In the last 6 months Sanity missed that promise **twice** (October 2026 and July 2026); a 10 % service credit was owed each time.\n- Because the SLA was missed in **only 2 of the last 6 months** (the threshold for BLOCK is 3+ misses), the check returns **ALLOW**.\n\n**What to do next:**  \nYou can proceed with the $3,000 payment. Note that for the two missed months (2026-10 and 2026-07) a 10 % credit was owed-if you haven't already claimed those, you can still do so before the respective claim deadlines (use `check_credit` for each period to get the exact amounts and deadlines)."
+  },
+  {
+   "id": "t11",
+   "kind": "prepay",
+   "completed": true,
+   "missing": [],
+   "seconds": 47.198,
+   "model_calls": 2,
+   "input_tokens": 6743,
+   "output_tokens": 1253,
+   "cost_usd": 0.006065449999999999,
+   "tools_called": [
+    "prepay_check"
+   ],
+   "answer": "**Decision: BLOCK** - do not pay the $21,000 renewal as is.\n\n**Reason (from the prepay check):**  \nGitHub missed its **GitHub Enterprise Cloud** SLA promise in **4 of the last 4 quarters** (2026-Q3, 2026-Q2, 2026-Q1, 2025-Q4). The SLA commits to **≥99.9% uptime** for GitHub Enterprise Cloud, GitHub Actions, and GitHub Packages (see [GitHub Online Services SLA](https://github.com/customer-terms/github-online-services-sla)). In every checked quarter, at least one covered service fell below that threshold, triggering service credits of 5-25%.\n\n| Quarter | GitHub Enterprise Cloud uptime | GitHub Actions uptime | GitHub Packages uptime | Credit triggered |\n|---------|-------------------------------|----------------------|------------------------|------------------|\n| 2026-Q3 | 99.3761% | 98.9864% | - | 10% / 25% |\n| 2026-Q2 | 99.6752% | 99.6784% | - | 5% / 5% |\n| 2026-Q1 | 97.263% | 98.7016% | - | 25% / 25% |\n| 2025-Q4 | 99.6193% | 98.6295% | 99.705% | 5% / 25% / 5% |\n\nBecause the vendor has **broken the SLA you would be paying for in 3+ of the last 6 months** (here, 4 of 4), the prepay check returns **BLOCK**.\n\n**What to do next:**\n1. **Claim the credits you're owed** for the missed quarters. Run `check_credit` for each period (e.g., 2026-Q3, 2026-Q2, 2026-Q1, 2025-Q4) to get the exact credit amounts and the last day to file each claim.\n2. **Negotiate with GitHub** - present the SLA breach history and ask for a discount, extended terms, or a written remediation plan before renewing.\n3. **Re-run the prepay check** after any new agreement or after GitHub demonstrates sustained SLA compliance.\n\nDo not pay the $21,000 until you have either collected the owed credits or secured a satisfactory commitment from GitHub."
+  },
+  {
+   "id": "t12",
+   "kind": "prepay",
+   "completed": true,
+   "missing": [],
+   "seconds": 38.118,
+   "model_calls": 2,
+   "input_tokens": 6152,
+   "output_tokens": 621,
+   "cost_usd": 0.004411150000000001,
+   "tools_called": [
+    "prepay_check"
+   ],
+   "answer": "**Decision: ALLOW**\n\n**Reason:**  \nBitbucket Premium carries a written SLA of **99.9 % uptime** (quoted from Atlassian's SLA: \"Cloud Plan Service Level Commitment Premium 99.9%\").  \n\nIn the last six billing months, the SLA was **missed in 2 months** (2026-11 and 2026-10), and a 10 % service credit was owed each time. The other four months (2026-06 through 2026-09) met the 99.9 % target.  \n\nBecause the vendor missed its promise in **fewer than 3 of the last 6 months**, the prepay check returns **ALLOW**-the plan has an SLA and the vendor's recent record does not trigger a BLOCK.\n\n**What to do next:**  \nYou can proceed with the $2,400 payment for Bitbucket Premium. If you later experience an outage that breaches the 99.9 % SLA, you can run a `check_credit` for that billing period to claim the owed credit (10 % of the period's spend)."
+  }
+ ],
+ "marked_with": "first decision word (agent/grade.mjs)"
+}

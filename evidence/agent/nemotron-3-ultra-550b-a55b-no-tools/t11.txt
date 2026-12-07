@@ -1,0 +1,33 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b, no tools
+Run: 2026-12-07T10:23:07.962Z
+
+QUESTION
+We are about to renew GitHub Enterprise Cloud for $21,000. Should we pay as is? Give the decision and the reason.
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+**Decision: Do not pay as is. Negotiate first.**
+
+**Reason:**  
+GitHub Enterprise Cloud renewals are almost always negotiable. Paying the quoted $21,000 without negotiation leaves money on the table. Typical leverage points:
+
+1. **Seat utilization** – If you’re not using all licensed seats, demand a true-up or reduction.
+2. **Multi-year commitment** – Offer 2–3 years for 10–20% off annual list.
+3. **Growth/usage data** – Show actual active users vs. licensed count; ask for tiered pricing.
+4. **Competitive quotes** – GitLab, Bitbucket, or self-hosted GitHub Enterprise Server pricing can anchor a discount.
+5. **Timing** – Renewals near fiscal quarter-end give GitHub incentive to deal.
+6. **Unused credits/overages** – Audit past 12 months for unclaimed credits or waived overages.
+
+**Action before paying:**
+- Request a usage report from GitHub (active committers, Actions minutes, storage).
+- Get a competitive quote (GitLab Ultimate, Bitbucket Data Center).
+- Ask your account manager for a “renewal proposal” with multi-year and reduced-seat options.
+- Set a hard deadline: “We need a revised quote 5 business days before auto-renew.”
+
+Only pay the $21,000 if negotiation fails and the deadline passes.
+
+MARKED: completed
+Right answer, written before the run: {"decision":"BLOCK"}
+Model calls 1, tokens 93 in / 470 out, cost $0.00106, 50.6 s

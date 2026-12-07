@@ -1,0 +1,41 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:24:23.453Z
+
+QUESTION
+We paid Atlassian $1,000 for Jira Premium in June 2026. Are we owed a credit, how much, and by when must we claim?
+
+TOOLS CALLED, IN ORDER
+list_vendors, check_credit
+
+ANSWER
+**Credit status (from `check_credit`)**
+
+| Item | Value |
+|------|-------|
+| **Vendor** | Jira (Atlassian) |
+| **Plan** | Jira Premium |
+| **Billing period** | 2026-06 (June 2026) |
+| **Amount you paid** | $1,000 USD |
+| **Credit owed** | **$250 USD** (25 % of the covered minutes) |
+| **Uptime on covered service** | 98.97 % (threshold = 99.9 %) |
+| **Covered minutes** | 445 minutes |
+| **Last day to claim** | **2026-07-15** (15 days after the period ended) |
+| **Decision code** | `WINDOW_CLOSED` |
+| **Check ID** | `CwLKbora` |
+| **View the check** | <https://moneyowed.vercel.app/check/CwLKbora> |
+| **Proof JSON** | <https://moneyowed.vercel.app/check/CwLKbora/proof.json> |
+
+**What this means**
+
+- The SLA for Jira Premium entitles you to a **$250 credit** for the June 2026 period because the service's uptime fell short of the 99.9 % target.
+- However, the claim window **closed on 15 July 2026**. The tool reports `days_left: -144`, meaning the deadline has already passed.
+
+**Next step**
+
+- Since the claim window is closed, there is **no action you can take to receive the credit** at this time. The credit is no longer claimable after 2026-07-15.
+
+If you have any other questions-e.g., about a different period, a different vendor, or future SLA monitoring-just let me know!
+
+MARKED: completed
+Right answer, written before the run: {"owed":true,"amount":250,"last_day":"2026-07-15"}
+Model calls 3, tokens 13132 in / 953 out, cost $0.00111, 25.5 s

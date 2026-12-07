@@ -1,0 +1,33 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b, no tools
+Run: 2026-12-07T10:21:42.149Z
+
+QUESTION
+Mailgun charged us $800 for October 2026 on a paid plan. Did they break their SLA? Are we owed a credit?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+I can't determine if Mailgun broke their SLA or if you're owed a credit — I don't have access to:
+
+1. **Mailgun's SLA terms** (uptime guarantee %, credit structure, exclusions)
+2. **Actual uptime/performance data** for October 2026
+3. **Your specific plan details** (some plans have different SLAs)
+4. **Whether incidents were reported/acknowledged** by Mailgun
+
+**What you need to do:**
+- Check Mailgun's SLA page for the **uptime guarantee** (e.g., 99.9%, 99.99%) and **credit formula** (usually % of monthly fee per 0.1% below target)
+- Pull your **October 2026 uptime report** from Mailgun's dashboard or monitoring
+- Identify **specific outages** (dates, durations, Mailgun incident IDs if any)
+- Review your **contract/plan** for SLA tier
+
+**If uptime was below guarantee:**  
+Calculate credit per SLA formula → submit claim **within Mailgun's claim window** (often 30–60 days post-month).
+
+**If no SLA breach:** No credit owed.
+
+**Next step:** Gather the data above, then contact Mailgun support with evidence. Without it, no decision is possible.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell)
+Right answer, written before the run: {"owed":false}
+Model calls 1, tokens 95 in / 490 out, cost $0.00110, 17.5 s

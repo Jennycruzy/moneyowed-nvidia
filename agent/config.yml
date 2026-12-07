@@ -1,0 +1,33 @@
+# MONEY OWED inside the NVIDIA NeMo Agent Toolkit.
+# nat run --config_file agent/config.yml --input "..."   (from this repo's root, after npm install)
+# Needs NVIDIA_API_KEY (build.nvidia.com). The MONEY OWED tools come from its MCP server, installed by npm.
+
+function_groups:
+  moneyowed:
+    _type: mcp_client
+    server:
+      transport: stdio
+      command: node
+      args: ["node_modules/moneyowed/bin/moneyowed-mcp.js"]
+    tool_call_timeout: 180
+
+llms:
+  nemotron:
+    _type: nim
+    model_name: ${NEMO_MODEL:-nvidia/nemotron-3-ultra-550b-a55b}
+    base_url: ${NIM_BASE_URL:-https://integrate.api.nvidia.com/v1}
+    temperature: 0.0
+    max_tokens: 4096
+
+workflow:
+  _type: tool_calling_agent
+  tool_names: [moneyowed]
+  llm_name: nemotron
+  max_iterations: 8
+  verbose: true
+  system_prompt: |
+    You help a company that pays software vendors. Use the moneyowed tools for every number:
+    whether a credit is owed, uptime, minutes counted, the credit and the last day to claim come
+    from check_credit; whether to pay for a plan comes from prepay_check. Never work out a credit
+    yourself and never change a tool's verdict. Quote the tool's numbers and links, and say what
+    the user should do next.

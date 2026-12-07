@@ -1,0 +1,29 @@
+{
+  "_about": "12 fixed jobs a finance or procurement team asks about its software vendors. Each right answer was written down before the first run, from MONEY OWED's live API (the vendor's own status history and its published SLA). A job is completed when the agent's final answer gives every required fact.",
+  "tasks": [
+    { "id": "t01", "kind": "credit", "question": "We paid Atlassian $1,000 for Jira Premium in June 2026. Are we owed a credit, how much, and by when must we claim?",
+      "right": { "owed": true, "amount": 250, "last_day": "2026-07-15" } },
+    { "id": "t02", "kind": "credit", "question": "Our Sanity Enterprise E1 bill for October 2026 was $3,000. Do they owe us a service credit? How much, and what is the last day to claim it?",
+      "right": { "owed": true, "amount": 300, "last_day": "2026-11-26" } },
+    { "id": "t03", "kind": "credit", "question": "We pay $2,000 a month for Bitbucket Premium. Did Bitbucket miss its uptime promise in November 2026, and if so what credit do we get and by when?",
+      "right": { "owed": true, "amount": 200, "last_day": "2026-12-15" } },
+    { "id": "t04", "kind": "credit", "question": "Jira Service Management Premium cost us $1,500 for June 2026. Is a credit owed, and what is the deadline to claim it?",
+      "right": { "owed": true, "amount": 150, "last_day": "2026-07-15" } },
+    { "id": "t05", "kind": "credit", "question": "We are on Prisma's Business plan and paid $500 for July 2026. Is Prisma's SLA credit owed to us? Give the amount and last day to claim.",
+      "right": { "owed": true, "amount": 50, "last_day": "2026-09-30" } },
+    { "id": "t06", "kind": "credit", "question": "Vercel Enterprise, October 2026, we paid $2,000. Are we owed anything under Vercel's SLA, how much, and until when could we claim?",
+      "right": { "owed": true, "amount": 200, "last_day": "2026-11-05" } },
+    { "id": "t07", "kind": "not_owed", "question": "Mailgun charged us $800 for October 2026 on a paid plan. Did they break their SLA? Are we owed a credit?",
+      "right": { "owed": false } },
+    { "id": "t08", "kind": "no_sla", "question": "We are on Jira Standard and paid $600 for March 2026. Jira was slow that month. Can we claim an SLA credit?",
+      "right": { "no_sla": true } },
+    { "id": "t09", "kind": "prepay", "question": "Procurement wants to buy Jira Standard for $900. Should we pay for it? Give the decision and the reason.",
+      "right": { "decision": "BLOCK" } },
+    { "id": "t10", "kind": "prepay", "question": "Should we pay $3,000 for Sanity Enterprise E1? Give the decision and the reason.",
+      "right": { "decision": "ALLOW" } },
+    { "id": "t11", "kind": "prepay", "question": "We are about to renew GitHub Enterprise Cloud for $21,000. Should we pay as is? Give the decision and the reason.",
+      "right": { "decision": "BLOCK" } },
+    { "id": "t12", "kind": "prepay", "question": "Is it safe to pay $2,400 for Bitbucket Premium? Give the decision and the reason.",
+      "right": { "decision": "ALLOW" } }
+  ]
+}

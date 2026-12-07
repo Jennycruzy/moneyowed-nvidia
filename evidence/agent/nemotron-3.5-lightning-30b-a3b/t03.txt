@@ -1,0 +1,61 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:25:25.485Z
+
+QUESTION
+We pay $2,000 a month for Bitbucket Premium. Did Bitbucket miss its uptime promise in November 2026, and if so what credit do we get and by when?
+
+TOOLS CALLED, IN ORDER
+check_credit, check_credit, draft_claim
+
+ANSWER
+**Verdict & Numbers (from `check_credit`)**  
+- **Verdict**: `OWED` - Bitbucket missed its uptime promise.  
+- **Uptime achieved**: **99.3618%** on covered services (SLA target: **99.9%**).  
+- **Unavailability counted**: **275.7 covered minutes** (outage on 2026-11-23 16:08 UTC - 20:44 UTC, Authentication service degraded).  
+- **Credit**: **10%** of the billed amount = **$200.00** (on a $2,000 / month Bitbucket Premium plan).  
+- **Last day to claim**: **2026-12-15** (inclusive; the 15-day claim window ends at 2026-12-16 00:00 UTC).  
+- **Check ID**: `rUxcQT_3`  
+- **AskLens check page**: <https://moneyowed.vercel.app/check/rUxcQT_3>  
+- **Proof JSON**: <https://moneyowed.vercel.app/check/rUxcQT_3/proof.json>  
+
+**What to do next**  
+You have a confirmed credit of **$200** that must be claimed no later than **15 December 2026**. To receive it, submit a service-credit request to Bitbucket (Atlassian) using the check ID `rUxcQT_3`.  
+
+A ready-to-send claim draft has been generated (see below). Send it to the vendor's SLA-specified address (the contact form at <https://support.atlassian.com/contact/>), reference the SLA commitment (99.9% for Premium) and the 10 % / $200 credit tier, and include the check ID. The claim must be sent **by 2026-12-15** to stay within the window.
+
+---
+**Draft claim (copy-and-send)**  
+```
+Subject: Service credit request under the Bitbucket SLA - 2026-11
+
+To: Ticket at support.atlassian.com
+
+Hello Bitbucket team,
+
+[your company] ([your account / org ID]) requests the service credit owed under your published SLA (https://www.atlassian.com/legal/sla) for Bitbucket Premium, period 2026-11 (2026-11-01 to 2026-11-30).
+
+Bitbucket: uptime 99.3618% against the 99.9% commitment (275.7 minutes of unavailability; 43.2 allowed). Credit tier: 10% = $200.00 on fees of $2000.00.  
+  Your SLA: "Cloud Plan Service Level Commitment Premium 99.9% Enterprise 99.95%"  
+  Credit table: "Premium Plan Cloud Products - Monthly Uptime Percentage Service Credit Less than 99.9% but greater than or equal to 99.0% 10% Less than 99.0% but greater than or equal to 95.0% 25% Less than 95.0% 50%"
+
+Incidents (from your public status history):  
+  - 2026-11-23 16:08 UTC to 2026-11-23 20:44 UTC: Authentication service degraded. (275.7 min; Pipelines marked partial outage); incident open 2026-11-23 15:19 UTC to 2026-11-23 20:44 UTC https://stspg.io/g5n7l5qhw4qn
+
+Total credit requested: $200.00.  
+This request is made within your claim window (15 days after the period ends; last day 2026-12-15).  
+We can provide our own request logs for these times on request.
+
+Thank you,  
+[your company]
+```
+
+**Next step for you:**  
+1. Copy the draft above, fill in your company name and org/ID if desired.  
+2. Send it as a ticket to **support.atlassian.com** (or the email address listed in Bitbucket's SLA).  
+3. Do so **no later than 2026-12-15** to claim the **$200** credit.  
+
+If you'd like me to submit the claim on your behalf or adjust any details, just let me know.
+
+MARKED: completed
+Right answer, written before the run: {"owed":true,"amount":200,"last_day":"2026-12-15"}
+Model calls 4, tokens 16212 in / 4404 out, cost $0.00202, 49.9 s

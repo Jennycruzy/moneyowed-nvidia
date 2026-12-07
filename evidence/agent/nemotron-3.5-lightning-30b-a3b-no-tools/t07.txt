@@ -1,0 +1,39 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b, no tools
+Run: 2026-12-07T10:32:47.986Z
+
+QUESTION
+Mailgun charged us $800 for October 2026 on a paid plan. Did they break their SLA? Are we owed a credit?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+**Decision: Insufficient information to confirm an SLA breach or credit eligibility.**
+
+**Why:**
+- **Date:** `October 2026` is in the future. Did you mean October 2024 or 2025? SLA credits only apply to billed periods that have already occurred.
+- **Missing SLA data:** I don't have access to your actual uptime metrics, Mailgun's current SLA terms, or whether any service interruptions occurred during the relevant period.
+- **No incident report:** SLA credits are typically triggered only when documented downtime falls below the promised threshold (e.g., <99.9% or <99.99% depending on the plan) and is reported within the vendor's claim window.
+
+**Typical Mailgun SLA rules (for reference):**
+- Most paid plans offer 99.9%–99.99% monthly uptime commitment.
+- Credits are usually **10% of the monthly fee** for each 0.1% below 99.9%, capped at 25–50% of the fee.
+- Credits must be claimed **within 30 days** of the invoice date (varies by contract).
+- Credits are automatic for some plans, but others require a support ticket with uptime evidence.
+
+**To determine if you're owed a credit, you need:**
+1. Confirm the billed month (correct the year if needed).
+2. Check Mailgun's Service Status or your usage dashboard for any outage/downtime during that period.
+3. Compare actual uptime to the SLA threshold for your specific plan.
+4. File a claim before the deadline (typically 30 days from the October invoice date).
+
+**Clear next step:** 
+- Log into your Mailgun billing/account page, locate the October invoice, and note the claim deadline.
+- If you had downtime, open a support ticket referencing the SLA and include uptime logs/monitoring data.
+- If no outage occurred, the $800 charge is correct and no credit is owed.
+
+**Bottom line:** Without a verified outage and timely claim, the charge stands. Reply with the correct billing month and any downtime evidence if you want me to calculate a specific credit amount.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell)
+Right answer, written before the run: {"owed":false}
+Model calls 1, tokens 95 in / 1283 out, cost $0.00026, 11.7 s

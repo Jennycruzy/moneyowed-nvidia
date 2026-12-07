@@ -1,0 +1,36 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:28:11.397Z
+
+QUESTION
+We are on Jira Standard and paid $600 for March 2026. Jira was slow that month. Can we claim an SLA credit?
+
+TOOLS CALLED, IN ORDER
+check_credit
+
+ANSWER
+**Result from `moneyowed__check_credit`**
+
+- **Vendor:** `jira`  
+- **Plan:** `standard`  
+- **Billing period:** `2026-03` (March 2026)  
+- **Amount paid:** $600 USD  
+
+**Tool verdict**
+
+> `PLAN_NOT_COVERED: Jira Standard has no SLA. The SLA text: "Jira (Premium and Enterprise)". Plans with an SLA: premium, enterprise`
+
+In other words, the **Jira Standard** plan does **not** have a written SLA, so no service-credit can be claimed for March 2026 under the MONEY OWED rules.
+
+---
+
+### What you should do next
+
+1. **No credit is owed** for the Standard plan because it lacks an SLA.  
+2. If you want SLA-protected service, consider upgrading to **Jira Premium** or **Jira Enterprise**, both of which include an SLA and would make a credit claim possible if outages meet the thresholds.  
+3. If you prefer to stay on Standard, you can contact Jira/Atlassian support to discuss the performance issues you experienced, but any refund or credit would be outside the formal SLA framework.  
+
+*No further tool calls are needed; the decision is already clear from the check.*
+
+MARKED: completed
+Right answer, written before the run: {"no_sla":true}
+Model calls 2, tokens 5650 in / 762 out, cost $0.00055, 16.2 s

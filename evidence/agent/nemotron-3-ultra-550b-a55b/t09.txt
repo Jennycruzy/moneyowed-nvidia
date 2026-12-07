@@ -1,0 +1,23 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:17:05.445Z
+
+QUESTION
+Procurement wants to buy Jira Standard for $900. Should we pay for it? Give the decision and the reason.
+
+TOOLS CALLED, IN ORDER
+prepay_check
+
+ANSWER
+**Decision: BLOCK** - do not pay for Jira Standard.
+
+**Reason (from the tool):**  
+"Jira Standard has no SLA: no uptime promise and no credit if it goes down."  
+The SLA page (https://www.atlassian.com/legal/sla) only covers **Jira Premium** and **Jira Enterprise**.
+
+**What to do next:**  
+- If your team needs an SLA-backed uptime guarantee and service credits, upgrade to **Jira Premium** or **Jira Enterprise** (both listed as plans with an SLA).  
+- If you proceed with Standard anyway, understand you are buying without any contractual uptime commitment or refund/credit mechanism for outages.
+
+MARKED: completed
+Right answer, written before the run: {"decision":"BLOCK"}
+Model calls 2, tokens 5672 in / 412 out, cost $0.00372, 26.0 s

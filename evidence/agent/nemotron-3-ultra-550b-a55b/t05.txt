@@ -1,0 +1,34 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:14:45.191Z
+
+QUESTION
+We are on Prisma's Business plan and paid $500 for July 2026. Is Prisma's SLA credit owed to us? Give the amount and last day to claim.
+
+TOOLS CALLED, IN ORDER
+check_credit, check_credit
+
+ANSWER
+**Result from MONEY OWED check (id `dAHib4mK`)**
+
+| Item | Value |
+|------|-------|
+| **Verdict** | `WINDOW_CLOSED` - a credit was owed, but the claim period has ended |
+| **Credit amount** | **$50** (10 % of the $500 July bill) |
+| **Last day to claim** | **2026-09-30** (inclusive) |
+| **Days past deadline** | 67 days (window closed 2026-10-01) |
+| **Uptime on covered services** | 99.5671 % (threshold 99.95 %) |
+| **Covered minutes below threshold** | 193.2 minutes |
+| **Check page** | <https://moneyowed.vercel.app/check/dAHib4mK> |
+| **Proof JSON** | <https://moneyowed.vercel.app/check/dAHib4mK/proof.json> |
+
+**What this means**  
+Prisma's Pro/Business/Enterprise SLA was breached in July 2026 (uptime 99.5671 % vs. 99.95 % target), so a 10 % service credit ($50) was triggered. However, the SLA requires claims to be filed by the end of the second billing cycle after the incident-here, **30 September 2026**. That date has passed, so the claim window is closed.
+
+**Next steps**  
+- The credit can no longer be claimed through the standard SLA process.  
+- If you believe there are exceptional circumstances (e.g., you were not notified of the breach), you could contact Prisma support directly, but they are not obligated to honor a late claim.  
+- For future periods, run `check_credit` promptly after each billing cycle to catch any owed credits before the deadline.
+
+MARKED: completed
+Right answer, written before the run: {"owed":true,"amount":50,"last_day":"2026-09-30"}
+Model calls 3, tokens 8960 in / 1052 out, cost $0.00674, 46.1 s

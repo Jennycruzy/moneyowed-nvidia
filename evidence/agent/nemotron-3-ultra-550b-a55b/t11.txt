@@ -1,0 +1,34 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:18:24.590Z
+
+QUESTION
+We are about to renew GitHub Enterprise Cloud for $21,000. Should we pay as is? Give the decision and the reason.
+
+TOOLS CALLED, IN ORDER
+prepay_check
+
+ANSWER
+**Decision: BLOCK** - do not pay the $21,000 renewal as is.
+
+**Reason (from the prepay check):**  
+GitHub missed its **GitHub Enterprise Cloud** SLA promise in **4 of the last 4 quarters** (2026-Q3, 2026-Q2, 2026-Q1, 2025-Q4). The SLA commits to **≥99.9% uptime** for GitHub Enterprise Cloud, GitHub Actions, and GitHub Packages (see [GitHub Online Services SLA](https://github.com/customer-terms/github-online-services-sla)). In every checked quarter, at least one covered service fell below that threshold, triggering service credits of 5-25%.
+
+| Quarter | GitHub Enterprise Cloud uptime | GitHub Actions uptime | GitHub Packages uptime | Credit triggered |
+|---------|-------------------------------|----------------------|------------------------|------------------|
+| 2026-Q3 | 99.3761% | 98.9864% | - | 10% / 25% |
+| 2026-Q2 | 99.6752% | 99.6784% | - | 5% / 5% |
+| 2026-Q1 | 97.263% | 98.7016% | - | 25% / 25% |
+| 2025-Q4 | 99.6193% | 98.6295% | 99.705% | 5% / 25% / 5% |
+
+Because the vendor has **broken the SLA you would be paying for in 3+ of the last 6 months** (here, 4 of 4), the prepay check returns **BLOCK**.
+
+**What to do next:**
+1. **Claim the credits you're owed** for the missed quarters. Run `check_credit` for each period (e.g., 2026-Q3, 2026-Q2, 2026-Q1, 2025-Q4) to get the exact credit amounts and the last day to file each claim.
+2. **Negotiate with GitHub** - present the SLA breach history and ask for a discount, extended terms, or a written remediation plan before renewing.
+3. **Re-run the prepay check** after any new agreement or after GitHub demonstrates sustained SLA compliance.
+
+Do not pay the $21,000 until you have either collected the owed credits or secured a satisfactory commitment from GitHub.
+
+MARKED: completed
+Right answer, written before the run: {"decision":"BLOCK"}
+Model calls 2, tokens 6743 in / 1253 out, cost $0.00607, 47.2 s

@@ -1,0 +1,40 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b, no tools
+Run: 2026-12-07T10:31:04.785Z
+
+QUESTION
+Our Sanity Enterprise E1 bill for October 2026 was $3,000. Do they owe us a service credit? How much, and what is the last day to claim it?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+I don't have access to Sanity's internal contract terms, your specific Enterprise Agreement, or the October 2026 invoice line items, so I can't definitively say whether a service credit is owed or calculate an amount/deadline. That said, here's the practical framework:
+
+🔹 **Are credits typically owed?**  
+Sanity (like most SaaS vendors) issues service credits almost exclusively under these conditions:
+- **SLA uptime violations** (e.g., guaranteed monthly availability not met)
+- **Confirmed billing errors** (duplicate charges, incorrect plan proration, tax miscalculation)
+- **Contractually negotiated enterprise provisions** (volume discounts, credit triggers, or remedy clauses)
+- **Service outages or data loss** documented per the SLA
+
+A credit is **not** automatically owed simply because the bill totaled $3,000.
+
+🔹 **How to determine if one applies**  
+1. **Review your Sanity Enterprise Agreement** or the October 2026 invoice for SLA percentages, credit formulas, and claim windows.  
+2. **Check for noted issues** on the invoice (outage incidents, support tickets, proration notes, error flags).  
+3. **Look at the invoice date**: most vendor credit claims must be submitted 30–90 days from the invoice date, but the exact deadline is contract-specific.
+
+🔹 **About the "October 2026" date**  
+If you're referring to a bill already issued, treat the claim window as starting from that invoice's official date. If this is a forward-looking or hypothetical question, note that October 2026 is still upcoming; any credit eligibility would depend on actual service performance or contract terms in effect at that time.
+
+🔹 **Recommended next step**  
+Contact Sanity's enterprise support or your account manager with the invoice number and ask:  
+> "Is there an SLA-based or contractually triggered service credit applicable to this $3,000 Enterprise E1 bill? If so, what is the credit amount and the last day to submit a claim?"
+
+They can pull your specific agreement, verify any SLA gaps or billing anomalies, and give you the exact credit (if any) and claim deadline.
+
+Would you like help locating Sanity's publicly available SLA/terms, or do you have invoice details (outage tickets, error notes, plan changes) I can help you map against typical credit triggers?
+
+MARKED: not completed, missing a decision (the answer says it cannot tell), amount $300, last day 2026-11-26
+Right answer, written before the run: {"owed":true,"amount":300,"last_day":"2026-11-26"}
+Model calls 1, tokens 105 in / 1568 out, cost $0.00032, 15.0 s

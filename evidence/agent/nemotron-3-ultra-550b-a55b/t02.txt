@@ -1,0 +1,41 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:12:52.479Z
+
+QUESTION
+Our Sanity Enterprise E1 bill for October 2026 was $3,000. Do they owe us a service credit? How much, and what is the last day to claim it?
+
+TOOLS CALLED, IN ORDER
+check_credit, check_credit, get_rule_card
+
+ANSWER
+**Answer from MONEY OWED**
+
+| Item | Value |
+|------|-------|
+| **Verdict** | `WINDOW_CLOSED` - a credit was owed, but the 30-day claim window has expired |
+| **Period checked** | October 2026 (2026-10) |
+| **Plan** | Sanity Enterprise E1 (plan id `e1`) |
+| **Bill used** | $3,000 |
+| **Uptime on covered services** | 99.2417 % (threshold: 99.9 %) |
+| **Minutes counted as downtime** | 338.5 minutes |
+| **Credit percentage** | 10 % |
+| **Credit amount** | **$300** (10 % of $3,000) |
+| **Last day to claim (inclusive)** | **2026-11-26** |
+| **Days past deadline** | 10 days (window closed 2026-11-26T16:33:37Z) |
+| **Check ID** | `YDwMeuiA` |
+| **Proof page** | <https://moneyowed.vercel.app/check/YDwMeuiA> |
+| **Proof JSON** | <https://moneyowed.vercel.app/check/YDwMeuiA/proof.json> |
+
+**Why the credit was owed**  
+Sanity's SLA for Enterprise E1 promises "at least 99.9% of the time" for the Sanity Service (API, CDN, Auth, GraphQL). In October 2026 the measured uptime was 99.2417 %, which is below the 99.9 % threshold. The SLA provides a single credit tier: **10 % of the monthly fee** for any month below the threshold. That works out to $300 on your $3,000 bill.
+
+**Why you can no longer claim it**  
+The SLA requires the subscriber to "notify Sanity within thirty (30) days from the missed Availability Commitment" by emailing `sla.support@sanity.io` with the subject "SLA Credit Request". The 30-day window ended on **26 November 2026**; today is past that date, so the claim window is closed.
+
+**What you should do next**  
+- **Nothing can be done for October 2026** - the contractual deadline has passed.  
+- For future months, monitor the check page (or run `check_credit` again) promptly after each billing period ends, and if a credit is owed, email `sla.support@sanity.io` with "SLA Credit Request" in the subject line within 30 days of the missed commitment.
+
+MARKED: completed
+Right answer, written before the run: {"owed":true,"amount":300,"last_day":"2026-11-26"}
+Model calls 4, tokens 13977 in / 1417 out, cost $0.01004, 45.8 s

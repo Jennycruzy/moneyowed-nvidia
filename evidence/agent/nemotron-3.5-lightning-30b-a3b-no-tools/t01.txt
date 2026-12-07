@@ -1,0 +1,41 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b, no tools
+Run: 2026-12-07T10:30:51.044Z
+
+QUESTION
+We paid Atlassian $1,000 for Jira Premium in June 2026. Are we owed a credit, how much, and by when must we claim?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+I don't have access to your Atlassian account or billing records, so I can't determine whether a credit is owed, how much, or the exact claim deadline for your June 2026 Jira Premium payment. Here's the practical framework:
+
+### 🔍 Is a credit owed?
+- **Standard renewal:** No credit is automatically issued for a routine $1,000 Jira Premium payment. Atlassian subscriptions are non-refundable unless canceled or modified by them.
+- **Credit-triggering events:** Credits are typically issued only for:
+  - Billing errors (e.g., double-charge, incorrect plan tier)
+  - Service outages affecting your ability to use Jira during the billing period
+  - Plan downgrades/upgrades initiated by Atlassian
+  - Enterprise agreement adjustments
+
+### 💰 How much?
+The amount, if any, depends entirely on the reason:
+- Billing error: Usually the full or partial overcharged amount.
+- Outage: Often calculated based on downtime duration and impact, per Atlassian's SLA/credit policy.
+- Without a specific trigger, the amount is $0.
+
+### ⏳ Last day to claim?
+- For **billing errors or outage credits**, Atlassian generally requires claims within **30–90 days** of the invoice date, but this varies by reason and is stated on the invoice or in their billing terms.
+- For standard renewals, no claim window applies because no credit is owed.
+
+### ✅ Recommended next steps
+1. **Check your June 2026 invoice and welcome/renewal email** for any credit notation, SLA references, or promotional terms.
+2. **Log into the Atlassian Billing Portal** → `Account > Billing & subscriptions` to see if a credit is already applied or pending.
+3. **If you believe there's an error**, open a billing support ticket immediately with your invoice number, the exact charge amount ($1,000), and a brief description (e.g., "unexpected charge," "double-charged," "service outage"). Include any relevant screenshots.
+4. **If you simply want to cancel or downgrade**, do so through the portal; future renewals can be adjusted, but past payments are typically not refunded.
+
+**Bottom line:** Without a documented billing error, outage, or Atlassian-initiated change, no credit is owed for this payment. If you suspect an error, contact Atlassian Billing Support within the next 30 days to preserve any claim window. Let me know if you have the invoice handy or a specific reason you think applies, and I can help you draft the support request.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell), amount $250, last day 2026-07-15
+Right answer, written before the run: {"owed":true,"amount":250,"last_day":"2026-07-15"}
+Model calls 1, tokens 101 in / 1799 out, cost $0.00037, 13.7 s

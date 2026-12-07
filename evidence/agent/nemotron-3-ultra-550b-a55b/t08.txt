@@ -1,0 +1,24 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:16:40.284Z
+
+QUESTION
+We are on Jira Standard and paid $600 for March 2026. Jira was slow that month. Can we claim an SLA credit?
+
+TOOLS CALLED, IN ORDER
+check_credit
+
+ANSWER
+**No - Jira Standard does not have an SLA, so no service credit can be claimed.**
+
+The check returned **`PLAN_NOT_COVERED`** with the vendor's own wording:  
+> "Jira (Premium and Enterprise). Plans with an SLA: premium, enterprise"
+
+Because your plan is **Standard**, it falls outside the SLA entirely. The $600 you paid for March 2026 is not eligible for any credit under Atlassian's written SLA.
+
+**What you can do next**
+- If you want SLA-backed uptime guarantees, you would need to upgrade to **Jira Premium** or **Jira Enterprise**.
+- For future bills, you can run a `prepay_check` before paying to confirm the plan you're buying carries an SLA and that the vendor has met it recently.
+
+MARKED: completed
+Right answer, written before the run: {"no_sla":true}
+Model calls 2, tokens 5572 in / 425 out, cost $0.00370, 25.2 s

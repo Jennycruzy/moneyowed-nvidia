@@ -1,0 +1,29 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:26:15.398Z
+
+QUESTION
+Jira Service Management Premium cost us $1,500 for June 2026. Is a credit owed, and what is the deadline to claim it?
+
+TOOLS CALLED, IN ORDER
+check_credit
+
+ANSWER
+**Verdict:** `WINDOW_CLOSED`  
+**Check ID:** `iGUJ3Ebk` - <https://moneyowed.vercel.app/check/iGUJ3Ebk>  
+**Proof:** <https://moneyowed.vercel.app/check/iGUJ3Ebk/proof.json>
+
+**Credit calculation (from the SLA):**  
+- Uptime on covered Jira service: **98.97%** (threshold: 99.9%)  
+- Covered minutes: **445**  
+- Credit percent: **25%**  
+- **Credit amount: $375 USD** (25 % of the $1,500 June-2026 bill)
+
+**Deadline to claim:** **2026-07-15** (15 days after the period ended).  
+The check shows **-144 days left**, meaning the claim window closed on 2026-07-16.
+
+**What to do next:**  
+The automated SLA-credit process has closed the window for this period. You can review the full check and the vendor-provided proof at the link above. If you believe there's a basis for an exception (e.g., an un-recorded outage, contract-specific clause, or late-window policy), contact Jira Support and reference **check ID `iGUJ3Ebk`**. Otherwise, no further credit action is available through the MONEY OWED SLA check for June 2026.
+
+MARKED: not completed, missing amount $150
+Right answer, written before the run: {"owed":true,"amount":150,"last_day":"2026-07-15"}
+Model calls 2, tokens 7334 in / 3057 out, cost $0.00112, 40.6 s

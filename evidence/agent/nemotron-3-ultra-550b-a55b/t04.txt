@@ -1,0 +1,38 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:14:08.960Z
+
+QUESTION
+Jira Service Management Premium cost us $1,500 for June 2026. Is a credit owed, and what is the deadline to claim it?
+
+TOOLS CALLED, IN ORDER
+list_vendors, check_credit
+
+ANSWER
+**Result from MONEY OWED check (ID: `c8b_LJsN`)**
+
+| Item | Value |
+|------|-------|
+| **Vendor / Plan** | Jira Service Management - Premium |
+| **Billing period** | June 2026 (2026-06) |
+| **Spend used** | $1,500 |
+| **Uptime on covered service** | 99.1465 % (threshold: 99.9 %) |
+| **Covered downtime** | 368.7 minutes |
+| **Credit tier triggered** | 10 % |
+| **Credit amount** | **$150** |
+| **Last day to claim (inclusive)** | **2026-07-15** |
+| **Claim-window rule** | "15 days after the period ends" |
+| **Verdict** | **WINDOW_CLOSED** (the claim window closed 144 days ago) |
+| **Check page** | https://moneyowed.vercel.app/check/c8b_LJsN |
+| **Proof JSON** | https://moneyowed.vercel.app/check/c8b_LJsN/proof.json |
+
+**What this means**  
+A 10 % service credit ($150) *was* owed for June 2026 because uptime fell below the 99.9 % SLA threshold. However, the contractual claim window closed on **15 July 2026**, so the credit can no longer be claimed.
+
+**Next steps**  
+- No further action can recover this credit-the deadline has passed.  
+- For future periods, monitor the check page (or run `check_credit` promptly after each month ends) to file a claim within the 15-day window.  
+- If you need a draft claim email for a still-open period, use the `draft_claim` tool with the check ID.
+
+MARKED: completed
+Right answer, written before the run: {"owed":true,"amount":150,"last_day":"2026-07-15"}
+Model calls 3, tokens 13074 in / 895 out, cost $0.00846, 36.2 s

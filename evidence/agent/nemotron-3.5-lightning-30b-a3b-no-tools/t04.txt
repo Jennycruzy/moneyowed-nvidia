@@ -1,0 +1,25 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b, no tools
+Run: 2026-12-07T10:31:39.286Z
+
+QUESTION
+Jira Service Management Premium cost us $1,500 for June 2026. Is a credit owed, and what is the deadline to claim it?
+
+TOOLS CALLED, IN ORDER
+(none)
+
+ANSWER
+**Credit owed:** Cannot be determined. I don't have access to your Atlassian account, invoice history, or billing configuration.
+
+**Amount:** N/A until reviewed in your account.
+
+**Deadline to claim:** If a credit exists, Atlassian typically allows 30 days from the invoice date or until the next billing cycle to apply/redeem it. The exact deadline, if any, will be listed on the specific invoice in your Atlassian admin console.
+
+**Key notes:** 
+- `June 2026` is future-dated. Please verify the actual billing period (e.g., June 2025) in your account.
+- Credits are usually issued for overpayments, plan changes, billing errors, or promotional adjustments. They do not apply automatically to standard renewals.
+
+**Decision:** No credit is known to be owed based on this summary. Log into your Atlassian admin console → Billing & licenses → view the invoice in question to check for any credited amount and its redemption deadline. If nothing appears, contact Atlassian Billing Support with your invoice ID to request a billing review.
+
+MARKED: not completed, missing a decision (the answer says it cannot tell), amount $150, last day 2026-07-15
+Right answer, written before the run: {"owed":true,"amount":150,"last_day":"2026-07-15"}
+Model calls 1, tokens 97 in / 1430 out, cost $0.00029, 20.9 s

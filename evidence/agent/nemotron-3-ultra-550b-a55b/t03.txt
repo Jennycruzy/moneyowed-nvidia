@@ -1,0 +1,37 @@
+Model: nvidia/nemotron-3-ultra-550b-a55b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:13:38.290Z
+
+QUESTION
+We pay $2,000 a month for Bitbucket Premium. Did Bitbucket miss its uptime promise in November 2026, and if so what credit do we get and by when?
+
+TOOLS CALLED, IN ORDER
+check_credit
+
+ANSWER
+**Yes - Bitbucket missed its uptime promise for November 2026, and a credit is owed.**
+
+| Item | Value (from MONEY OWED check `P5LhwG1a`) |
+|------|------------------------------------------|
+| **Verdict** | `OWED` |
+| **Plan** | Bitbucket Premium |
+| **Period** | 2026-11 |
+| **Your spend** | $2,000 |
+| **Measured uptime** | 99.3618 % (threshold is 99.9 %) |
+| **Minutes counted as downtime** | 275.7 |
+| **Credit tier triggered** | 10 % |
+| **Credit amount** | **$200** |
+| **Last day to claim (inclusive)** | **2026-12-15** (9 days from today) |
+| **Claim window rule** | "15 days after the period ends" |
+| **Check page** | <https://moneyowed.vercel.app/check/P5LhwG1a> |
+| **Proof JSON** | <https://moneyowed.vercel.app/check/P5LhwG1a/proof.json> |
+
+**What to do next**  
+1. **File the claim before 2026-12-15** - the window closes at midnight UTC on 16 December.  
+2. Use the **draft-claim tool** to generate a ready-to-send email (it includes the vendor's claim address and an AskLens safety check on that link).  
+3. Send the email to Bitbucket's billing/support address and keep the proof JSON for your records.
+
+Would you like me to draft the claim email now?
+
+MARKED: completed
+Right answer, written before the run: {"owed":true,"amount":200,"last_day":"2026-12-15"}
+Model calls 2, tokens 5826 in / 718 out, cost $0.00446, 30.7 s

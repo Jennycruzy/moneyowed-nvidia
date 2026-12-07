@@ -1,0 +1,41 @@
+Model: nvidia/nemotron-3.5-lightning-30b-a3b in NeMo Agent Toolkit with the MONEY OWED tools
+Run: 2026-12-07T10:28:27.591Z
+
+QUESTION
+Procurement wants to buy Jira Standard for $900. Should we pay for it? Give the decision and the reason.
+
+TOOLS CALLED, IN ORDER
+prepay_check
+
+ANSWER
+**Decision:** **BLOCK** - do **not** pay for Jira Standard at this time.
+
+**Why:**  
+The `prepay_check` run for *Jira Standard* returned:
+
+| Item | Value |
+|------|-------|
+| **Vendor** | Jira |
+| **Plan** | standard |
+| **Amount** | $900 USD |
+| **Decision** | **BLOCK** |
+| **Reason** | "Jira Standard has no SLA: no uptime promise and no credit if it goes down." |
+| **SLA quote** | "Jira (Premium and Enterprise)" - the only plans that carry an SLA are Premium and Enterprise. |
+| **Plans with an SLA** | • Jira Premium  <br>• Jira Enterprise |
+
+Because the Standard plan has **no Service-Level Agreement**, there is no formal uptime guarantee or automatic credit if the service experiences an outage. Procurement would be taking on that risk without any contractual protection.
+
+**What to do next**
+
+1. **Upgrade the plan** - If you need the SLA protection, switch to *Jira Premium* or *Jira Enterprise* (both have SLAs and are listed in the `plans_with_sla` array).  
+2. **Proceed with Standard** - If you accept the risk, you can go ahead and pay the $900, but be aware that no credit or uptime guarantee is provided.  
+3. **Re-run the check** later if you change the plan or need a different region/configuration.
+
+*Quote from the tool:*  
+> "Jira Standard has no SLA: no uptime promise and no credit if it goes down."  
+
+Use this guidance to decide whether to proceed with the purchase or to request an upgrade to a plan that includes an SLA.
+
+MARKED: completed
+Right answer, written before the run: {"decision":"BLOCK"}
+Model calls 2, tokens 5650 in / 706 out, cost $0.00054, 17.1 s
