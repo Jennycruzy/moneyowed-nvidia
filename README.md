@@ -57,14 +57,16 @@ The agent ([agent/config.yml](agent/config.yml)) is a NeMo Agent Toolkit `tool_c
 
 ## MONEY OWED repos
 
+Each partner's work has its own repo, with its own results and a way to rerun them. The partner repos install the MONEY OWED engine from the main repo.
+
 | Repo | What it is |
 |---|---|
 | [moneyowed](https://github.com/Jennycruzy/moneyowed) | The app: website, Telegram bot, command line, MCP server and agent integrations ([live](https://moneyowed.vercel.app)) |
 | [moneyowed-sla](https://github.com/Jennycruzy/moneyowed-sla) | Telegraph miner 6198: SLA compliance, uptime, API health and contract answers for any buyer, with a daily public accuracy check |
 | [moneyowed-mainnet](https://github.com/Jennycruzy/moneyowed-mainnet) | Every mainnet transaction (real USDC on Solana and Base), rechecked with one command |
-| **moneyowed-nvidia** | This repo: Nemotron and the NeMo Agent Toolkit, cost per completed job and results in dollars |
-| [moneyowed-tencent](https://github.com/Jennycruzy/moneyowed-tencent) | Support requests resolved with Tencent Hunyuan |
-| [moneyowed-statseeker](https://github.com/Jennycruzy/moneyowed-statseeker) | Carrier SLA credits across 2,000 stores from Statseeker telemetry |
+| **moneyowed-nvidia** | This repo. NVIDIA (#22, #23): Nemotron in the NeMo Agent Toolkit with MONEY OWED's tools, cost per completed job and results in dollars |
+| [moneyowed-tencent](https://github.com/Jennycruzy/moneyowed-tencent) | Tencent (#30, #02): support requests resolved with Hunyuan, against Hunyuan alone |
+| [moneyowed-statseeker](https://github.com/Jennycruzy/moneyowed-statseeker) | Statseeker, Walmart, CVS (#39-#44): carrier SLA credits across 2,000 stores from Statseeker telemetry |
 
 ## License
 
