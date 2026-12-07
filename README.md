@@ -4,6 +4,8 @@ A company pays dozens of software vendors. Each month someone has to ask: did a 
 
 **Telegraph use cases:** #22 (Nemotron and NIM: comparative results, cost per completed task) and #23 (NeMo Agent Toolkit).
 
+**Page:** https://moneyowed.vercel.app/nvidia
+
 ## 1. The agent: cost per completed job
 
 Twelve fixed jobs a finance or procurement team asks: six "are we owed a credit, how much, by when", one where the SLA was met, one plan with no SLA, and four "should we pay for this plan". The right answer to each was written down before any run ([agent/tasks.json](agent/tasks.json)). A job is completed only if the final answer states every required fact: the amount and the last day to claim, or the right decision. Each model ran each job twice, with the MONEY OWED tools in the NeMo Agent Toolkit and with no tools, on 7 December 2026 through NVIDIA's API.
